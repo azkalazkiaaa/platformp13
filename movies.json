@@ -1,0 +1,104 @@
+{
+  "result": [
+    {
+      "id": "1",
+      "title": "The Shawshank Redemption",
+      "year": "1994",
+      "genre": "Drama",
+      "rating": "9.3",
+      "director": "Frank Darabont",
+      "duration": "142 min",
+      "poster": "https://image.tmdb.org/t/p/w500/q6y0Go1tsGEsmtFryDOJo3dEmqu.jpg"
+    },
+    {
+      "id": "2",
+      "title": "The Godfather",
+      "year": "1972",
+      "genre": "Crime, Drama",
+      "rating": "9.2",
+      "director": "Francis Ford Coppola",
+      "duration": "175 min",
+      "poster": "https://image.tmdb.org/t/p/w500/3bhkrj58Vtu7enYsRolD1fZdja1.jpg"
+    },
+    {
+      "id": "3",
+      "title": "The Dark Knight",
+      "year": "2008",
+      "genre": "Action, Crime",
+      "rating": "9.0",
+      "director": "Christopher Nolan",
+      "duration": "152 min",
+      "poster": "https://image.tmdb.org/t/p/w500/qJ2tW6WMUDux911r6m7haRef0WH.jpg"
+    },
+    {
+      "id": "4",
+      "title": "Pulp Fiction",
+      "year": "1994",
+      "genre": "Crime, Drama",
+      "rating": "8.9",
+      "director": "Quentin Tarantino",
+      "duration": "154 min",
+      "poster": "https://image.tmdb.org/t/p/w500/d5iIlFn5s0ImszYzBPb8JPIfbXD.jpg"
+    },
+    {
+      "id": "5",
+      "title": "Forrest Gump",
+      "year": "1994",
+      "genre": "Drama, Romance",
+      "rating": "8.8",
+      "director": "Robert Zemeckis",
+      "duration": "142 min",
+      "poster": "https://image.tmdb.org/t/p/w500/arw2vcBveWOVZr6pxd9XTd1TdQa.jpg"
+    },
+    {
+      "id": "6",
+      "title": "Inception",
+      "year": "2010",
+      "genre": "Action, Sci-Fi",
+      "rating": "8.8",
+      "director": "Christopher Nolan",
+      "duration": "148 min",
+      "poster": "https://image.tmdb.org/t/p/w500/9gk7adHYeDvHkCSEqAvQNLV5Uge.jpg"
+    },
+    {
+      "id": "7",
+      "title": "The Matrix",
+      "year": "1999",
+      "genre": "Action, Sci-Fi",
+      "rating": "8.7",
+      "director": "Lana Wachowski",
+      "duration": "136 min",
+      "poster": "https://image.tmdb.org/t/p/w500/f89U3ADr1oiB1s9GkdPOEpXUk5H.jpg"
+    },
+    {
+      "id": "8",
+      "title": "Interstellar",
+      "year": "2014",
+      "genre": "Adventure, Drama",
+      "rating": "8.6",
+      "director": "Christopher Nolan",
+      "duration": "169 min",
+      "poster": "https://image.tmdb.org/t/p/w500/gEU2QniE6E77NI6lCU6MxlNBvIx.jpg"
+    },
+    {
+      "id": "9",
+      "title": "The Silence of the Lambs",
+      "year": "1991",
+      "genre": "Crime, Thriller",
+      "rating": "8.6",
+      "director": "Jonathan Demme",
+      "duration": "118 min",
+      "poster": "https://image.tmdb.org/t/p/w500/uS9m8OBk1A8eM9I042bx8XXpqAq.jpg"
+    },
+    {
+      "id": "10",
+      "title": "Parasite",
+      "year": "2019",
+      "genre": "Drama, Thriller",
+      "rating": "8.6",
+      "director": "Bong Joon Ho",
+      "duration": "132 min",
+      "poster": "https://image.tmdb.org/t/p/w500/7IiTTgloJzvGI1TAYymCfbfl3vT.jpg"
+    }
+  ]
+}
